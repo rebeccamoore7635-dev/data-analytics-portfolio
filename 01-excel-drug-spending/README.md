@@ -37,7 +37,6 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 
 **Calculated columns**
 - `YoY_Change_2023_2024`: percent change in total spending from 2023 to 2024, calculated as (2024 − 2023) / 2023. Left blank when 2023 spending was blank or zero, to avoid divide-by-zero errors.
-- Hand-checked the first rows against the raw numbers (e.g., 44,355.04 → 10,454.60 = −76.4%). My first version divided incorrectly and produced impossible values below −100%, which I caught and fixed.
 - Note: `Chg_Avg_Spnd_Per_Dsg_Unt_23_24` and `CAGR_Avg_Spnd_Per_Dsg_Unt_20_24` came with the CMS file and measure change in *price per dosage unit*, not total spending. They are different from my column.
 
 ## Findings
