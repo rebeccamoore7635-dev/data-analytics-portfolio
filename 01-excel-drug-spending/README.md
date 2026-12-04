@@ -1,5 +1,6 @@
 # Excel Drug Spending Analysis
 Raw Data consists of: 14,536 rows/subjects, 46 columns/attributes
+
 Attributes per subject include the following:
   - Brand name (Brnd_Name)
   - Generic name (Gnrc_Name)
