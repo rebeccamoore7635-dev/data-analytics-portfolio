@@ -27,8 +27,8 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
   - Outlier flag (`Outlier_Flag_[year]`)
 
 ## Process
-- 'Overall' under the `Mftr_Name` column signifies a combination of all manufacturers for one particular drug, and those rows reflect that drug's total values across all manufacturers. These are the only rows needed for the project task.
-  - hello
+- Duplicated the sheet of raw data and named it 'Working Data' to apply filters.
+- Kept only rows in which `Mftr_Name` is 'Overall' (3,625 of 14,536 rows) because manufacturer rows break down the same totals and would double-count spending. Copied and pasted these remaining rows into a new sheet titled 'Clean Data'.
 
 ## Findings
 [Insert your chart screenshots here.]
