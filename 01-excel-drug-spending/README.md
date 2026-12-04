@@ -1,17 +1,36 @@
-# Excel Drug Spending Analysis
-Raw Data consists of: 14,536 rows/subjects, 46 columns/attributes
+# Medicare Part D Drug Spending Analysis
 
-Attributes per subject include the following:
-  - Brand name (Brnd_Name) # STR
-  - Generic name (Gnrc_Name) STR
-  - Total manufacturers (Tot_Mftr) INT
-  - Manufacturer name (Mftr_Name) STR
-  - Attributes for each individual year:
-     - Total spending in [2020-2024] (Tot_Spndng_[2020-2024])
-     - Total dosage units sold in [2020-2024] (Tot_Dsg_Unts_[2020-2024])
-     - Total claims in [2020-2024] (Tot_Clms_[2020-2024])
-     - Total benefactors in [2020-2024] (Tot_Benes_[2020-2024])
-     - Average spending per dosage units (weighted) in [2020-2024] (Avg_Spnd_Per_Dsg_Unt_Wghtd_[2020-2024])
-     - Average spending per claim in [2020-2024] (Avg_Spnd_Per_Clm_[2020-2024])
-     - Average spending per benefactor in [2020-2024] (Avg_Spnd_Per_Bene_[2020-2024])
-     - Whether or not an outlier is present in [2020-2024] (Outlier_Flag_[2020-2024])
+## Key Takeaway
+[Fill in last: one or two sentences with your main finding.]
+
+## The Question
+Which drugs drive the most Medicare Part D spending, and which are growing fastest?
+
+## The Data
+- **Source:** CMS Medicare Part D Spending by Drug (data.cms.gov)
+- **Size:** 14,536 rows, 46 columns
+- **Years covered:** 2020 to 2024
+
+**Columns:**
+- Brand name (`Brnd_Name`)
+- Generic name (`Gnrc_Name`)
+- Total manufacturers (`Tot_Mftr`)
+- Manufacturer name (`Mftr_Name`)
+- Yearly columns, repeated for each year 2020 to 2024:
+  - Total spending (`Tot_Spndng_[year]`)
+  - Total dosage units (`Tot_Dsg_Unts_[year]`)
+  - Total claims (`Tot_Clms_[year]`)
+  - Total beneficiaries (`Tot_Benes_[year]`)
+  - Average spending per dosage unit, weighted (`Avg_Spnd_Per_Dsg_Unt_Wghtd_[year]`)
+  - Average spending per claim (`Avg_Spnd_Per_Clm_[year]`)
+  - Average spending per beneficiary (`Avg_Spnd_Per_Bene_[year]`)
+  - Outlier flag (`Outlier_Flag_[year]`)
+
+## Process
+[Cleaning decisions, formulas, and pivots you used. Fill in as you go.]
+
+## Findings
+[Insert your chart screenshots here.]
+
+## Limitations
+[What the data can't tell you.]
