@@ -28,7 +28,7 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 
 ## Process
 - 'Overall' under the `Mftr_Name` column signifies a combination of all manufacturers for one particular drug, and those rows reflect that drug's total values across all manufacturers. These are the only rows needed for the project task.
-  -
+  - hello
 
 ## Findings
 [Insert your chart screenshots here.]
