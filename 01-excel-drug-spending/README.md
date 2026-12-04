@@ -2,8 +2,8 @@
 Raw Data consists of: 14,536 rows/subjects, 46 columns/attributes
 
 Attributes per subject include the following:
-  - Brand name (Brnd_Name) *STR
-  - Generic name (Gnrc_Name) *STR
+  - Brand name (Brnd_Name) # STR
+  - Generic name (Gnrc_Name) STR
   - Total manufacturers (Tot_Mftr) INT
   - Manufacturer name (Mftr_Name) STR
   - Attributes for each individual year:
