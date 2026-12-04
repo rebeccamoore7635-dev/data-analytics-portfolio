@@ -27,9 +27,18 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
   - Outlier flag (`Outlier_Flag_[year]`)
 
 ## Process
-- Duplicated the sheet of raw data and named it 'Working Data' to apply filters.
-- Kept only rows in which `Mftr_Name` is 'Overall' (3,625 of 14,536 rows) because manufacturer rows break down the same totals and would double-count spending. Copied and pasted these remaining rows into a new sheet titled 'Clean Data'.
-- Blank spending values appear where a drug had no reported Part D activity that year. The CMS data dictionary doesn't explain blanks, so later years were spot-checked to confirm. Treated blanks as "no data," not $0.
+
+**Tool:** Google Sheets ([view-only link](PASTE-YOUR-LINK-HERE))
+
+**Cleaning**
+- Duplicated the raw data sheet and named it `Working Data` so the original stays untouched.
+- Kept only rows where `Mftr_Name` is "Overall" (3,625 of 14,536 rows). Manufacturer rows break down the same totals, so keeping them would double-count spending.
+- Blank spending values appear where a drug had no reported Part D activity that year (e.g., Abilify Asimtufii in 2020). The CMS data dictionary doesn't explain blanks, so I spot-checked later years. Blanks were treated as "no data," not $0.
+
+**Calculated columns**
+- `YoY_Change_2023_2024`: percent change in total spending from 2023 to 2024, calculated as (2024 − 2023) / 2023. Left blank when 2023 spending was blank or zero, to avoid divide-by-zero errors.
+- Hand-checked the first rows against the raw numbers (e.g., 44,355.04 → 10,454.60 = −76.4%). My first version divided incorrectly and produced impossible values below −100%, which I caught and fixed.
+- Note: `Chg_Avg_Spnd_Per_Dsg_Unt_23_24` and `CAGR_Avg_Spnd_Per_Dsg_Unt_20_24` came with the CMS file and measure change in *price per dosage unit*, not total spending. They are different from my column.
 
 ## Findings
 [Insert your chart screenshots here.]
