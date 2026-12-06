@@ -43,6 +43,10 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 - `CAGR_Spend_2020_24`: compound annual growth rate of total spending, (2024 / 2020)^(1/4) − 1. Blank when 2020 or 2024 spending was missing or zero, so drugs that entered the market after 2020 have no growth value.
 - `Baseline_1M_Plus`: flags drugs with at least $1M in 2020 spending. Used to exclude tiny baselines from "fastest-growing" results, because small starting amounts produce misleadingly large percentages. The $1M cutoff is a judgment call. First few columns were manually verified for accuracy.
 
+**Validation checks**
+- Rank check: the rank-1 drug for 2024 spending is apixaban (Eliquis), and its spending matches the column maximum.
+- Baseline filter: 1,827 of 3,625 drugs (about 50%) had at least $1M in 2020 spending and are included in growth rankings; the rest are excluded as too small a baseline to give meaningful growth rates.
+
 ## Findings
 [Insert your chart screenshots here.]
 
