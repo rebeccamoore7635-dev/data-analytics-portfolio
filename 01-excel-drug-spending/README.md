@@ -28,7 +28,7 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 
 ## Process
 
-**Tool:** Google Sheets ([view-only link](PASTE-YOUR-LINK-HERE))
+**Tool:** Google Sheets ([view-only link]((https://docs.google.com/spreadsheets/d/1JjF9A1x7GEhOaVwAIlQP3b1XUGOxNkX7tfFdDkSKSzs/edit?usp=sharing))
 
 **Cleaning**
 - Duplicated the raw data sheet and named it `Working Data` so the original stays untouched.
