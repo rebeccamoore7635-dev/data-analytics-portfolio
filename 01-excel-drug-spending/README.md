@@ -42,10 +42,17 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 - `Rank_Spend_2024`: displays placement in ranking for total spending in 2024, calculated by using the `RANK` function on the `Tot_Spndng_2024` in descending order. Sheet was sorted in descending order of this column to verify accuracy.
 - `CAGR_Spend_2020_24`: compound annual growth rate of total spending, (2024 / 2020)^(1/4) − 1. Blank when 2020 or 2024 spending was missing or zero, so drugs that entered the market after 2020 have no growth value.
 - `Baseline_1M_Plus`: flags drugs with at least $1M in 2020 spending. Used to exclude tiny baselines from "fastest-growing" results, because small starting amounts produce misleadingly large percentages. The $1M cutoff is a judgment call. First few columns were manually verified for accuracy.
+- `Category`: uses `VLOOKUP` on `Gnrc_Name` to label any drugs not in the `Categories` table as "Other."
+
+**Analysis**
+- Created a `Categories` table assigning a therapeutic category to the top 100 generics by 2024 spending (from a pivot on `Gnrc_Name`). All other drugs are labeled "Other." The 100 labeled drugs account for ~72.03% of 2024 spending.
+- Categories were assigned manually and checked against MedLinePlus, so some drugs could reasonably fit more than one category.
+- Decided to analyze by **generic name** rather than brand, because one generic can appear under several brand names.
 
 **Validation checks**
 - Rank check: the rank-1 drug for 2024 spending is apixaban (Eliquis), and its spending matches the column maximum.
 - Baseline filter: 1,827 of 3,625 drugs (about 50%) had at least $1M in 2020 spending and are included in growth rankings; the rest are excluded as too small a baseline to give meaningful growth rates.
+- Label count: all rows with the category "Other" were counted to ensure that everything was correctly labeled.
 
 ## Findings
 [Insert your chart screenshots here.]
