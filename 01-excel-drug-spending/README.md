@@ -46,7 +46,7 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 
 **Analysis**
 - Created a `Categories` table assigning a therapeutic category to the top 100 generics by 2024 spending (from a pivot on `Gnrc_Name`). All other drugs are labeled "Other." The 100 labeled drugs account for ~72.03% of 2024 spending.
-- Categories were assigned manually and checked against MedLinePlus, so some drugs could reasonably fit more than one category.
+  - Note: Categories were assigned manually and checked against MedLinePlus, so some drugs could reasonably fit more than one category.
 - Decided to analyze by **generic name** rather than brand, because one generic can appear under several brand names.
 
 **Validation checks**
@@ -58,4 +58,4 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 [Insert your chart screenshots here.]
 
 ## Limitations
-[What the data can't tell you.]
+- Categories were assigned manually, cover only the top 100 generics, and some drugs fit more than one category (e.g., dapagliflozin is used for diabetes, heart failure, and kidney disease)."
