@@ -43,19 +43,24 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 - `CAGR_Spend_2020_24`: compound annual growth rate of total spending, (2024 / 2020)^(1/4) − 1. Blank when 2020 or 2024 spending was missing or zero, so drugs that entered the market after 2020 have no growth value.
 - `Baseline_1M_Plus`: flags drugs with at least $1M in 2020 spending. Used to exclude tiny baselines from "fastest-growing" results, because small starting amounts produce misleadingly large percentages. The $1M cutoff is a judgment call. First few columns were manually verified for accuracy.
 - `Category`: uses `VLOOKUP` on `Gnrc_Name` to label any drugs not in the `Categories` table as "Other."
+- `Absolute_Dollar_Growth` (2024 minus 2020, blanks as $0) includes drugs launched after 2020, such as tirzepatide, which have no CAGR because they had no 2020 baseline.
+  - Note: Growth is measured per generic name as CAGR of total spending, 2020 to 2024, limited to generics with at least $10M in 2020 spending. Top growers are mostly recent launches, so high CAGR reflects market entry, not rising demand for established drugs. 
 
 **Analysis**
 - Created a `Categories` table assigning a therapeutic category to the top 100 generics by 2024 spending (from a pivot on `Gnrc_Name`). All other drugs are labeled "Other." The 100 labeled drugs account for ~72.03% of 2024 spending.
   - Note: Categories were assigned manually and checked against MedLinePlus, so some drugs could reasonably fit more than one category.
 - Decided to analyze by **generic name** rather than brand, because one generic can appear under several brand names.
+- The growth analysis uses all rows (no row-level filter). Baseline filtering is applied at the generic level: CAGR is calculated only for generics with at least $10M in 2020 spending. This is a judgment call.
 
 **Validation checks**
 - Rank check: the rank-1 drug for 2024 spending is apixaban (Eliquis), and its spending matches the column maximum.
 - Baseline filter: 1,827 of 3,625 drugs (about 50%) had at least $1M in 2020 spending and are included in growth rankings; the rest are excluded as too small a baseline to give meaningful growth rates.
 - Label count: all rows with the category "Other" were counted to ensure that everything was correctly labeled.
+- Caught and removed a leftover pivot filter that excluded about $32B of 2024 spending, found by comparing grand totals across pivots.
 
 ## Findings
 [Insert your chart screenshots here.]
 
 ## Limitations
 - Categories were assigned manually, cover only the top 100 generics, and some drugs fit more than one category (e.g., dapagliflozin is used for diabetes, heart failure, and kidney disease)."
+- Several drugs are split across salt or formulation names (e.g., bempedoic acid and bempedoic acid/ezetimibe are separate rows), so some growth rates describe part of a drug family.
