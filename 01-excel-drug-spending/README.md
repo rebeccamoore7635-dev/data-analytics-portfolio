@@ -51,6 +51,8 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
   - Note: Categories were assigned manually and checked against MedLinePlus, so some drugs could reasonably fit more than one category.
 - Decided to analyze by **generic name** rather than brand, because one generic can appear under several brand names.
 - The growth analysis uses all rows (no row-level filter). Baseline filtering is applied at the generic level: CAGR is calculated only for generics with at least $10M in 2020 spending. This is a judgment call.
+- After removing a leftover pivot filter, the growth pivot reconciled to the category pivot: 2024 total of $288.67B. Total spending grew from $194.09B (2020) to $288.67B (2024), about 10.4% per year.
+- Top 5 generics by dollars added (semaglutide, apixaban, empagliflozin, tirzepatide, dapagliflozin) account for about 47% of total growth.
 
 **Validation checks**
 - Rank check: the rank-1 drug for 2024 spending is apixaban (Eliquis), and its spending matches the column maximum.
@@ -59,8 +61,8 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 - Caught and removed a leftover pivot filter that excluded about $32B of 2024 spending, found by comparing grand totals across pivots.
 
 ## Findings
-[Insert your chart screenshots here.]
 
 ## Limitations
 - Categories were assigned manually, cover only the top 100 generics, and some drugs fit more than one category (e.g., dapagliflozin is used for diabetes, heart failure, and kidney disease)."
 - Several drugs are split across salt or formulation names (e.g., bempedoic acid and bempedoic acid/ezetimibe are separate rows), so some growth rates describe part of a drug family.
+  - Some drugs appear under multiple names (e.g., acalabrutinib vs. acalabrutinib maleate), which understates or overstates their growth.
