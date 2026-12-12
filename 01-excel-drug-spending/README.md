@@ -10,6 +10,7 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 - **Source:** CMS Medicare Part D Spending by Drug (data.cms.gov)
 - **Size:** 14,536 rows, 46 columns
 - **Years covered:** 2020 to 2024
+- **Spending definition:** gross drug cost per CMS (Medicare, plan, and beneficiary payments combined, before rebates).
 
 **Columns:**
 - Brand name (`Brnd_Name`)
@@ -63,6 +64,7 @@ Which drugs drive the most Medicare Part D spending, and which are growing faste
 ## Findings
 
 ## Limitations
+- **Spending is gross, not net.** CMS spending figures are based on gross drug cost, meaning the total for each prescription claim, including Medicare, plan, and beneficiary payments. They do not reflect manufacturer rebates or other price concessions, which CMS is prohibited from disclosing. Actual net spending is lower than reported, and the gap is likely larger for some drugs than others, so rankings by spending may differ from rankings by net cost.
 - Categories were assigned manually, cover only the top 100 generics, and some drugs fit more than one category (e.g., dapagliflozin is used for diabetes, heart failure, and kidney disease)."
-- Several drugs are split across salt or formulation names (e.g., bempedoic acid and bempedoic acid/ezetimibe are separate rows), so some growth rates describe part of a drug family.
-  - Some drugs appear under multiple names (e.g., acalabrutinib vs. acalabrutinib maleate), which understates or overstates their growth.
+- Several drugs are split across salt or formulation names (e.g., bempedoic acid and bempedoic acid/ezetimibe are separate rows), so some growth rates describe part of a drug family. Some drugs appear under multiple names (e.g., acalabrutinib vs. acalabrutinib maleate), which understates or overstates their growth.
+- The data only covers spending from Medicare Part D, and it does not include other payers or settings that may impact rankings.
