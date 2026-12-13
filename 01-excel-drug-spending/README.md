@@ -42,7 +42,7 @@ Which drugs drive the most Part D spending, and which are adding the most?
 - Blank spending values appear where a drug had no reported Part D activity that year (e.g., Abilify Asimtufii in 2020). The CMS data dictionary doesn't explain blanks, so I spot-checked later years. Blanks were treated as "no data," not $0.
 
 **Calculated columns**
-- `YoY_Change_2023_2024`: percent change in total spending from 2023 to 2024, calculated as (2024 − 2023) / 2023. Left blank when 2023 spending was blank or zero, to avoid divide-by-zero errors. First few columns were manually verified for accuracy.
+- `YoY_Change_2023_2024`: percent change in total spending from 2023 to 2024, calculated as (2024 − 2023) / 2023. Left blank when 2023 spending was blank or zero, to avoid divide-by-zero errors. First few rows were manually verified for accuracy.
   - Note: `Chg_Avg_Spnd_Per_Dsg_Unt_23_24` and `CAGR_Avg_Spnd_Per_Dsg_Unt_20_24` came with the CMS file and measure change in *price per dosage unit*, not total spending. They are different from my column.
 - `Rank_Spend_2024`: displays placement in ranking for total spending in 2024, calculated by using the `RANK` function on the `Tot_Spndng_2024` in descending order. Sheet was sorted in descending order of this column to verify accuracy.
 - `CAGR_Spend_2020_24`: compound annual growth rate of total spending, (2024 / 2020)^(1/4) − 1. Blank when 2020 or 2024 spending was missing or zero, so drugs that entered the market after 2020 have no growth value.
