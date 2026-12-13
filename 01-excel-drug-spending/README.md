@@ -68,14 +68,17 @@ Which drugs drive the most Part D spending, and which are adding the most?
 ## Findings
 ### 1. Spending is concentrated
 ![Top 10 Generics](chart1.png)
+
 The top 10 generics total about $88.7B of $288.7B in 2024 gross spending (31%). Apixaban alone is $20.8B (7.2%).
 
 ### 2. Growth is even more concentrated
 ![Dollars Added](chart2.png)
+
 Total gross spending rose from $194.1B in 2020 to $288.7B in 2024, about 10.4% per year. Semaglutide, apixaban, empagliflozin, tirzepatide, and dapagliflozin added $44.6B, 47% of the $94.6B net increase.
 
 ### 3. Diabetes leads the labeled categories
 ![Spending by Category](chart3.png)
+
 Endocrine/Diabetes totals $56.6B (about 20% of spending), ahead of Cancer ($33.1B) and Anticoagulant ($27.0B). The 100 labeled generics cover 72% of spending, so the "Other" bar is the largest single group.
 
 ## Limitations
