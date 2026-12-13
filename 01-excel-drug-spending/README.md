@@ -1,7 +1,9 @@
 # Medicare Part D Drug Spending Analysis
 
+**[View the workbook](https://docs.google.com/spreadsheets/d/1JjF9A1x7GEhOaVwAIlQP3b1XUGOxNkX7tfFdDkSKSzs/edit?usp=sharing)**
+
 ## Key Takeaway
-[Fill in last: one or two sentences with your main finding.]
+Medicare Part D spending is highly concentrated: the top 10 generics account for about 31% of 2024 gross spending, and five drugs account for about 47% of the net growth since 2020. Four of those five growth drivers are diabetes drugs (semaglutide, empagliflozin, tirzepatide, dapagliflozin), while apixaban, the top spender, adds a large amount of money at a slower growth rate.
 
 ## The Question
 Which drugs drive the most Medicare Part D spending, and which are growing fastest?
