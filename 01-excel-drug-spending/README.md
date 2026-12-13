@@ -1,4 +1,4 @@
-# Medicare Part D Drug Spending Analysis (Google Sheets)
+# Medicare Part D Drug Spending Analysis (Spreadsheets)
 
 **[View the workbook](https://docs.google.com/spreadsheets/d/1JjF9A1x7GEhOaVwAIlQP3b1XUGOxNkX7tfFdDkSKSzs/edit?usp=sharing)**
 
