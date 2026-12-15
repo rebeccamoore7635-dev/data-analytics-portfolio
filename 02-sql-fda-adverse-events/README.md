@@ -5,7 +5,7 @@
 - **Dates covered:** July-September 2026 (3rd quarter)
 - **Imported tables:** `demo` (421,405 rows), `drug` (1,582,987 rows), `reac` (1,362,204 rows). Loaded into SQLite with `$` as the delimiter.
 
-**Coulumns:**
+**Columns:**
 
 - **Found in all three tables (`demo`, `drug`, `reac`):**
   - `primaryid`: Primary key across all data files; unique number for identifying FAERS reports
