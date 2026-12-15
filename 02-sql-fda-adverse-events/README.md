@@ -7,7 +7,7 @@
 
 **Coulumns:**
 
--**Found in all three tables (demo, drug, reac):**
+- **Found in all three tables (demo, drug, reac):**
   - `primaryid`: Primary key across all data files; unique number for identifying FAERS reports
   - `caseid`: Number for identifying a FAERS case
 
