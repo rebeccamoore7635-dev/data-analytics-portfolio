@@ -12,8 +12,6 @@
   - `caseid`: Number for identifying a FAERS case
 
 - **Demographic File (demo):**
-  - `primaryid`: Primary key across all data files; unique number for identifying FAERS reports
-  - `caseid`: Number for identifying a FAERS case
   - `caseversion`: Safety report version number; number encounter/follow-up for the FAERS case
   - `i_f_code`: Code of inital (I) or follow-up (F) status report
   - `event_dt`: Date the adverse event occurred/began
