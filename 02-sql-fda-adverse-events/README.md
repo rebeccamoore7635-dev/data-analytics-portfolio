@@ -7,11 +7,11 @@
 
 **Coulumns:**
 
-- **Found in all three tables (demo, drug, reac):**
+- **Found in all three tables (`demo`, `drug`, `reac`):**
   - `primaryid`: Primary key across all data files; unique number for identifying FAERS reports
   - `caseid`: Number for identifying a FAERS case
 
-- **Demographic File (demo):**
+- **Demographic File (`demo`):**
   - `caseversion`: Safety report version number; number encounter/follow-up for the FAERS case
   - `i_f_code`: Code of inital (I) or follow-up (F) status report
   - `event_dt`: Date the adverse event occurred/began
@@ -36,7 +36,7 @@
   - `reporter_country`: Country of the reporter in latest version of case
   - `occr_country`: Country where event occurred
  
-- **Drug File (drug):**
+- **Drug File (`drug`):**
   - `drug_seq`: Unique number for identifying a drug for a case
   - `role_cod`: Code for drug's reported role in event
   - `drugname`: Name of medicinal product (Valid Trade Name or verbatim name)
@@ -55,7 +55,7 @@
   - `dose_form`: Form of dose reported
   - `dose_freq`: Code for frequency
  
-- **Reaction File (reac)**
+- **Reaction File (`reac`)**
   - `pt`: "Preferred Term"-level medical terminology describing the event, using the Medical Dictionary for Regulatory Activities (MedDRA)
   - `drug_rec_act`: Drug Recur Action Data populated with reaction/event information if/when the event reappears upon readministration of the drug
 
