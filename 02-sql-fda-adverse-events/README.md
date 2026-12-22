@@ -5,9 +5,7 @@
 - **Dates covered:** July-September 2026 (3rd quarter)
 - **Imported tables:** `demo` (421,404 rows), `drug` (1,582,986 rows), `reac` (1,362,203 rows). Loaded into SQLite with `$` as the delimiter.
 
-**Columns:**
-
-**Tables used** (all joined on `primaryid`):
+**Tables/Columns used** (all joined on `primaryid`):
 - `demo` (one row per report): `primaryid`, `caseid`, `caseversion`, `age`, `age_cod`, `sex`, `event_dt`, `fda_dt`, `occr_country`
 - `drug` (one row per drug per report): `primaryid`, `drug_seq`, `role_cod`, `drugname`, `prod_ai`
 - `reac` (one row per reaction per report): `primaryid`, `pt` (MedDRA preferred term)
