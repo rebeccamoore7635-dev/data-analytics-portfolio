@@ -1,9 +1,9 @@
 # FDA Adverse Events Analysis (SQL)
 
 ## The Data
-- **Source:** [FDA Adverse Event Monitoring System (AEMS) Latest Quarterly Data Files](https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html) - File type: ASCII (Raw files are not stored in this repository due to their large size)
-- **Dates covered:** July-September 2026 (3rd quarter)
-- **Imported tables:** `demo` (421,404 rows), `drug` (1,582,986 rows), `reac` (1,362,203 rows). Loaded into SQLite with `$` as the delimiter.
+**Source:** [FDA Adverse Event Monitoring System (AEMS) Latest Quarterly Data Files](https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html) - File type: ASCII (Raw files are not stored in this repository due to their large size)
+**Dates covered:** July-September 2026 (3rd quarter)
+**Imported tables:** `demo` (421,404 rows), `drug` (1,582,986 rows), `reac` (1,362,203 rows). Loaded into SQLite with `$` as the delimiter.
 
 **Tables/Columns used** (all joined on `primaryid`):
 - `demo` (one row per report): `primaryid`, `caseid`, `caseversion`, `age`, `age_cod`, `sex`, `event_dt`, `fda_dt`, `occr_country`
