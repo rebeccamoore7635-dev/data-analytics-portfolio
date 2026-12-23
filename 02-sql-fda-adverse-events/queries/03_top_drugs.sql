@@ -13,3 +13,11 @@ WHERE d.role_cod = 'PS'
 GROUP BY UPPER(TRIM(d.prod_ai))
 ORDER BY reports DESC
 LIMIT 20;
+
+-- Checking which rows are missing an active ingredient
+
+SELECT COUNT(*) AS ps_rows_missing_ai
+FROM drug d
+JOIN demo_clean c ON c.primaryid = d.primaryid
+WHERE d.role_cod = 'PS'
+  AND (d.prod_ai IS NULL OR TRIM(d.prod_ai) = '');
