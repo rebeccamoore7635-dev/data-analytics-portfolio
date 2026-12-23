@@ -19,6 +19,15 @@ Full column definitions are in the FDA's FAERS documentation.
 - **Orphans:** 3 drug rows had no matching report; dropped automatically by joins.
 - **Data types:** all columns imported as TEXT, so numeric fields use `CAST`
 
+## Analysis 
+- **Counting rule:** a drug counts once per report, and only when it is the primary suspect (`role_cod = 'PS'`). Drugs are grouped by active ingredient (`prod_ai`, upper-cased and trimmed) to merge brand names and spelling variants.
+- **Data quality:** 0 primary-suspect rows were missing an active ingredient.
+- **Top result:** dupilumab had the most primary-suspect reports (45,033), followed by tirzepatide (19,276) and semaglutide (10,206).
+  - **Note:** the top of this list is not a ranking of "most dangerous drugs." It's a ranking of who generates the most reports.
+
 ## Limitations
-- Some data elements represented in the XML version of the data are not represented in the ASCII version of the data (which is the version I am using in this project) and vice versa. This could mean that some data fields that are present in the XML version may not be present in the ASCII version due to difference in formatting, and it is possible this could lead to a lower amount of readable data.
-- Clinical caveat: Reports were submitted for any adverse event that occurred after the administration of a certain drug; this does not necessarily mean that the drug itself directly caused the adverse event.
+- **Clinical caveat:** Reports were submitted for any adverse event that occurred after the administration of a certain drug; this does not necessarily mean that the drug itself directly caused the adverse event.
+- **Patient support programs:** Many newer biologics (dupilumab, risankizumab, bimekizumab, nemolizumab, upadacitinib) have manufacturer-run programs that submit reports on enrolled patients, which can inflate counts. I believe this is a known pattern in FAERS, but verify it before stating it as fact.
+- **Wide use and media attention:** Tirzepatide and semaglutide are heavily prescribed and widely discussed, and both categories tend to generate more reporting.
+- **Newness:** Newly launched drugs often get a burst of reporting early on.
+- **Formatting differences:** Some data elements represented in the XML version of the data are not represented in the ASCII version of the data (which is the version I am using in this project) and vice versa. This could mean that some data fields that are present in the XML version may not be present in the ASCII version due to difference in formatting, and it is possible this could lead to a lower amount of readable data.
