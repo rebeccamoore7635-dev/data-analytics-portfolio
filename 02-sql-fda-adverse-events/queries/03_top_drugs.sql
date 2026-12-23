@@ -21,3 +21,11 @@ FROM drug d
 JOIN demo_clean c ON c.primaryid = d.primaryid
 WHERE d.role_cod = 'PS'
   AND (d.prod_ai IS NULL OR TRIM(d.prod_ai) = '');
+
+-- Investigating unfamiliar drug names in top 20 to trace back to possible alternative brand names
+
+SELECT drugname, COUNT(*) AS n
+FROM drug
+WHERE UPPER(TRIM(prod_ai)) = 'ORFORGLIPRON CALCIUM'
+GROUP BY drugname
+ORDER BY n DESC;
