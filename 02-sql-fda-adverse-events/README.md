@@ -14,7 +14,8 @@ Full column definitions are in the FDA's FAERS documentation.
 
 ## Cleaning
 - **Deduplication:** 421,404 reports belonged to 421,403 cases (one case had two versions). Kept the latest `caseversion` per `caseid` in `demo_clean`.
-- **Deleted cases:** removed cases listed in the FDA's `DELETE26Q3.txt` file. [Add count.]
+- **Deleted cases:** `DELETE26Q3.txt` lists 4,215 case IDs withdrawn by the FDA. Only 2 appeared in this quarter's data (the rest belong to earlier quarters) and were removed, leaving 421,401 cases in `demo_clean`.
+- **Using the clean table:** `drug` and `reac` still contain rows for old versions and deleted cases, so every analysis query joins through `demo_clean` to filter them out.
 - **Orphans:** 3 drug rows had no matching report; dropped automatically by joins.
 - **Data types:** all columns imported as TEXT, so numeric fields use `CAST`
 
