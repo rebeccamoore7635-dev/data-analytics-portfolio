@@ -9,7 +9,7 @@
   - `demo` (one row per report): `primaryid`, `caseid`, `caseversion`, `age`, `age_cod`, `sex`, `event_dt`, `fda_dt`, `occr_country`
   - `drug` (one row per drug per report): `primaryid`, `drug_seq`, `role_cod`, `drugname`, `prod_ai`
   - `reac` (one row per reaction per report): `primaryid`, `pt` (MedDRA preferred term)
-  * Full column definitions are in the FDA's FAERS documentation. *
+  - *Full column definitions are in the FDA's FAERS documentation.*
 
 ## Cleaning
 - **Deduplication:** 421,404 reports belonged to 421,403 cases (one case had two versions). Kept the latest `caseversion` per `caseid` in `demo_clean`.
